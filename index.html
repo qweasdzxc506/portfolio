@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ServerMemory | Full-Stack Developer & Logo Designer</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-color: #e2e8f0;
+            --accent-color: #38bdf8;
+            --card-bg: #1e293b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            max-width: 800px;
+            margin: 60px auto 40px auto;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        section {
+            margin-bottom: 40px;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: #fff;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 8px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .skill-tag {
+            background: #293548;
+            padding: 10px;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+            border: 1px solid #334155;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .skill-tag:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent-color);
+            color: #fff;
+        }
+
+        .nda-box {
+            border-left: 4px solid #f59e0b;
+            background: rgba(245, 158, 11, 0.1);
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 15px;
+        }
+
+        .nda-title {
+            color: #f59e0b;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: #0f172a;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: opacity 0.2s;
+        }
+
+        .contact-btn:hover {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ServerMemory</h1>
+        <div class="subtitle">Full-Stack Developer & Logo Designer</div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About me</h2>
+            <p>I am a commercial software engineer and designer with <strong>3 years of professional experience</strong>. I create comprehensive digital products from scratch: from backend architecture to visual style and logo design. The combination of strong engineering skills and creative thinking allows me to find non-standard solutions and implement projects of any complexity on a turnkey basis.</p>
+        </section>
+
+        <section id="tech-stack">
+            <h2>Tech Stack</h2>
+            <p>I use a wide range of programming languages and master <strong>all web frameworks</strong> built for them. This expertise gives me complete freedom in choosing and combining the best tools for any specific task:</p>
+            <div class="skills-grid">
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">Kotlin</div>
+                <div class="skill-tag">Java</div>
+                <div class="skill-tag">JavaScript</div>
+                <div class="skill-tag">TypeScript</div>
+                <div class="skill-tag">Go</div>
+                <div class="skill-tag">Rust</div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="nda-box">
+                <div class="nda-title">🔒 Access Restricted (NDA)</div>
+                <p>All my past projects — from major corporate systems to unique brandings — are protected by Non-Disclosure Agreements (NDA). I strictly respect the confidentiality of my clients. Upon request, I can describe my role, architectural approaches, and solved business problems in detail without disclosing any trade secrets.</p>
+            </div>
+        </section>
+
+        <section id="contacts">
+            <h2>Contacts</h2>
+            <p>Ready to discuss your project, architecture, or brand identity development. Reach out via my only contact method:</p>
+            <a href="mailto:servermemory@ukr.net" class="contact-btn">Email Me</a>
+        </section>
+    </main>
+
+</body>
+</html>
